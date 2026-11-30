@@ -1,0 +1,31 @@
+body{
+    background-color:rgba(129, 67, 201, 0.985);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: rgb(198, 174, 222);
+    border-radius:20px;
+}
+label{
+    display:block;
+    margin-top: 15px;
+}
+input select{
+    width: 100%;
+    padding: 50px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+button{
+    width: 180px;
+    padding: 10px;
+    margin-top:20px;
+    background-color: green;
+    color: solid black;
+    border: auto;
+    border-radius: 5px;
+    cursor: pointer;
+}
